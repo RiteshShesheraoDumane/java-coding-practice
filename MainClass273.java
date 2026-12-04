@@ -1,0 +1,33 @@
+class Demo{
+	void display()
+	{
+		int a=80;// a is a local variable of display method 
+		System.out.println(a);
+		for(int i=1;i<=5;i++)
+		{
+			int b=76;// b is a local variable of for loop 
+			System.out.println(b);
+			if(i==5)
+			{
+				int c=8;//  c is a local veriable of if block
+				System.out.println(c);
+			}
+			
+		}
+		
+	}	
+	
+
+}
+class MainClass273
+{
+	public static void main(String[] args) 
+	{
+        	Demo d1=new Demo();
+			d1.display();
+		
+			
+    }
+}
+
+	
