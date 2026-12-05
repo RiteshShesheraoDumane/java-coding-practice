@@ -10,16 +10,13 @@ class Demo{
 		{
 			int b=76;// b is a local variable of for loop 
 			System.out.println(b);
-			if(i==5)
+			if(i==5)d
 			{
 				int c=8;//  c is a local veriable of if block
 				System.out.println(c);
 			}
-		}
-		
+		}	
 	}	
-	
-
 }
 class MainClass273
 {
@@ -27,12 +24,17 @@ class MainClass273
 	{
         	Demo d1=new Demo();
 			d1.r=23;
-			System.out.println(d1.r);
+			System.out.println(d1.r);//23
 		Demo d2=new Demo();
 			d2.name="Ritesh";
-			System.out.println(d2.name);
-			d1.display();
-		
+			System.out.println(d2.name);//Ritesh
+			d1.display();	//80
+					//76
+					//76
+					//76
+					//76
+					//76
+					//8		
 			
     }
 }
