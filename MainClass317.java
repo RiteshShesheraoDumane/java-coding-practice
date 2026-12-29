@@ -4,8 +4,8 @@ class MainClass317
 	{
 		// wap to seperate odd and even element from array here i am solving problem by pointer 8:37
 		int a[]={16,15,22,19,14,17,20,12,10,13};
-		//       i
-		//				     j
+		//             i
+		//				  j
 		int i=0;int j=a.length-1;
 		while(i<j)//
 		{
